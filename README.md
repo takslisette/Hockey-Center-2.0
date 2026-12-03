@@ -32,7 +32,8 @@ Projektin tavoitteena oli hyödyntää ulkoisia JavaScript-kirjastoja, erityises
 
 - **Julkaistu sovellus:** [Hockey Center 2.0](https://hockey-center-2-0.netlify.app/)
 - **GitHub-repositorio:** [Hockey Center 2.0 GitHub](https://github.com/takslisette/Hockey-Center-2.0)
-- **Projektin videoesittely:** [Lisää videon linkki tähän]
+- **Projektin videoesittely:** https://video.laurea.fi/media/t/0_u88os53h
+
 
 ## Tietoja sovelluksesta
 
