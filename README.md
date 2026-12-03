@@ -99,9 +99,6 @@ Haastavinta loppuen lopuksi oli ulkoasun muokkaaminen omannäköiseksi. Halusin 
 
 Jos aikaa olisi enemmän, lisäisin sovellukseen pelaajakohtaisia tilastoja, enemmän joukkueiden tietoja sekä visuaalisia tilastokaavioita. (Esim pelaajakortteja)
 
-### Mitä opin?
-
-[Kirjoita omin sanoin, mitä opit jQuerystä, AJAX-kutsuista, Bootstrapista, DOM-skriptauksesta ja sovelluksen julkaisemisesta.]
 
 ### Mistä haluaisin oppia lisää?
 
