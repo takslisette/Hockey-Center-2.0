@@ -129,4 +129,6 @@ Myös ohjelmakoodin toteuttamisessa, muun muassa visuaalisenkuvan apuna. Virheid
 
 ## Lisenssi
 
-[Lisää lisenssitiedot, kun olet valinnut projektille lisenssin.]
+Tämä projekti on lisensoitu MIT-lisenssillä.
+
+Lisätietoja: [MIT License](LICENSE).
